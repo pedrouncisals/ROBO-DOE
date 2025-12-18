@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/*.log
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+analise_periodo_*.py
+
+# PDFs temporários/debug
+pdfs_doeal/*debug*.pdf
+pdfs_doeal/*temp*.pdf
+pdfs_doeal/*teste*.pdf
+
+# Arquivos de compilação
+*.spec
+*.exe
+*.bat
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dados sensíveis (manter estrutura mas não conteúdo)
+# dados/config.json (manter template)
+# notificacoes/*.txt (manter estrutura)
+
+# Arquivos de histórico
+data/
+dados/historico/

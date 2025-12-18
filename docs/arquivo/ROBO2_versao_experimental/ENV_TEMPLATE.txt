@@ -1,0 +1,36 @@
+# Configurações do Banco de Dados PostgreSQL
+# Copie este arquivo para .env e preencha com suas credenciais
+
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=doe_al_uncisal
+DB_USER=postgres
+DB_PASSWORD=sua_senha_aqui
+
+# Configurações de LLM (escolha uma opção)
+# Opção 1: OpenAI
+OPENAI_API_KEY=sua_chave_openai_aqui
+LLM_PROVIDER=openai
+LLM_MODEL=gpt-4-turbo-preview
+
+# Opção 2: Anthropic
+# ANTHROPIC_API_KEY=sua_chave_anthropic_aqui
+# LLM_PROVIDER=anthropic
+# LLM_MODEL=claude-3-opus-20240229
+
+# URL do Diário Oficial do Estado de Alagoas
+DOE_AL_BASE_URL=https://www.imprensaoficial.al.gov.br
+
+# Configurações de Tesseract OCR (caminho do executável)
+# Windows: C:\Program Files\Tesseract-OCR\tesseract.exe
+# Linux/macOS: tesseract (deve estar no PATH)
+TESSERACT_CMD=
+
+# Diretórios de armazenamento
+DATA_DIR=./data
+PDFS_DIR=./data/pdfs
+LOGS_DIR=./data/logs
+
+# Configurações de Logging
+LOG_LEVEL=INFO
+

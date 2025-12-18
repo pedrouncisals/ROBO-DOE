@@ -1,0 +1,27 @@
+# Dependências principais
+requests>=2.25.1
+pdfplumber>=0.7.0
+urllib3>=1.26.0
+
+# Dependências opcionais - OCR (Fase 2)
+# Instalar Tesseract OCR separadamente:
+# Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# Linux: sudo apt-get install tesseract-ocr tesseract-ocr-por
+# macOS: brew install tesseract
+pytesseract>=0.3.10
+Pillow>=10.1.0
+pdf2image>=1.16.3
+
+# Dependências opcionais - LLM (Fase 2)
+# Escolha uma opção:
+openai>=1.3.5
+# anthropic>=0.7.7  # Descomente se usar Anthropic
+
+# Variáveis de ambiente built-in (não precisam instalação)
+# tkinter - geralmente já vem com Python
+# pathlib - built-in Python 3.4+
+# threading - built-in
+# json - built-in
+# datetime - built-in
+# subprocess - built-in
+# time - built-in 

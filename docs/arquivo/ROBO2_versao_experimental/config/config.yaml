@@ -1,0 +1,48 @@
+# Configurações do Sistema de Análise do DOE-AL
+
+# Palavras-chave para filtro primário
+palavras_chave:
+  - "UNCISAL"
+  - "Universidade Estadual de Ciências da Saúde"
+  - "Universidade Estadual de Ciências da Saúde de Alagoas"
+
+# Categorias de classificação
+categorias:
+  - "Nomeação"
+  - "Exoneração"
+  - "Designação"
+  - "Lei"
+  - "Decreto"
+  - "Portaria"
+  - "Edital"
+  - "Reajuste / Subsídio / Remuneração"
+  - "Outros"
+
+# Configurações de extração
+extracao:
+  # Tamanho mínimo de trecho para processar (caracteres)
+  tamanho_minimo_trecho: 50
+  # Tamanho máximo de trecho para enviar ao LLM (caracteres)
+  tamanho_maximo_trecho: 5000
+  # Usar OCR mesmo se PDF tiver texto
+  forcar_ocr: false
+
+# Configurações de LLM
+llm:
+  temperatura: 0.1
+  max_tokens: 2000
+  timeout: 30
+
+# Configurações de armazenamento
+armazenamento:
+  # Manter PDFs por quantos dias (0 = indefinido)
+  dias_retencao_pdf: 365
+  # Verificar duplicatas por hash
+  verificar_duplicatas: true
+
+# Configurações de logging
+logging:
+  nivel: INFO
+  formato: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  arquivo: "data/logs/doe_al.log"
+

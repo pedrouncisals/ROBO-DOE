@@ -1,0 +1,11 @@
+=== MONITORAMENTO DOE/AL - UNCISAL ===
+Data: 29/07/2025 09:48:54
+PDF: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50892
+Nomeações encontradas: 0
+
+❌ Nenhuma nomeação da UNCISAL encontrada neste DOE/AL.
+
+=== INFORMAÇÕES TÉCNICAS ===
+PDF salvo em: pdfs_doeal\DOEAL_20250729_094804.pdf
+Data de execução: 29/07/2025 09:48:54
+Sistema: Monitor DOE/AL - UNCISAL

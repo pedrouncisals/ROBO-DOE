@@ -1,0 +1,80 @@
+{
+  "data_teste": "2025-07-30T11:33:59.752321",
+  "total_testados": 10,
+  "ids_encontrados": [
+    50893
+  ],
+  "maior_id_encontrado": 50893,
+  "resultados_detalhados": [
+    {
+      "id": 50893,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50893",
+      "existe": true,
+      "status_code": 200,
+      "timestamp": "2025-07-30T11:33:52.865137"
+    },
+    {
+      "id": 50894,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50894",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:53.570297"
+    },
+    {
+      "id": 50895,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50895",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:54.275188"
+    },
+    {
+      "id": 50896,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50896",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:54.988945"
+    },
+    {
+      "id": 50897,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50897",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:55.675199"
+    },
+    {
+      "id": 50898,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50898",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:56.415282"
+    },
+    {
+      "id": 50899,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50899",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:57.095147"
+    },
+    {
+      "id": 50900,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50900",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:57.822836"
+    },
+    {
+      "id": 50901,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50901",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:58.525283"
+    },
+    {
+      "id": 50902,
+      "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50902",
+      "existe": false,
+      "status_code": 404,
+      "timestamp": "2025-07-30T11:33:59.248906"
+    }
+  ]
+}

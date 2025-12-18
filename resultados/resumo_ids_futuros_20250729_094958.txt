@@ -1,0 +1,19 @@
+TESTE DE IDs FUTUROS - DOE/AL
+Data: 29/07/2025 09:49:58
+==================================================
+
+Total de IDs testados: 10
+IDs encontrados: 0
+Nenhum novo ID encontrado.
+
+Detalhes:
+ID 50893: NÃO EXISTE
+ID 50894: NÃO EXISTE
+ID 50895: NÃO EXISTE
+ID 50896: NÃO EXISTE
+ID 50897: NÃO EXISTE
+ID 50898: NÃO EXISTE
+ID 50899: NÃO EXISTE
+ID 50900: NÃO EXISTE
+ID 50901: NÃO EXISTE
+ID 50902: NÃO EXISTE

@@ -1,0 +1,31 @@
+{
+  "telegram": {
+    "token": "SEU_TOKEN_AQUI",
+    "chat_id": "SEU_CHAT_ID_AQUI"
+  },
+  "email": {
+    "from": "seu@email.com",
+    "to": "destino@email.com",
+    "password": "sua_senha",
+    "smtp_server": "smtp.seuprovedor.com",
+    "smtp_port": 587
+  },
+  "monitoramento": {
+    "horario_execucao": "08:00",
+    "dias_semana": [
+      "segunda",
+      "terca",
+      "quarta",
+      "quinta",
+      "sexta"
+    ],
+    "max_retries": 3,
+    "retry_delay": 5
+  },
+  "sistema": {
+    "limpeza_automatica": true,
+    "dias_limpeza": 7,
+    "modo_proativo": true,
+    "testar_ids_futuros": true
+  }
+} 
